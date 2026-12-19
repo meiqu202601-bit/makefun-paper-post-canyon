@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#e78b61">
+  <title>Paper Post Canyon</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+  <main id="game-shell" aria-label="Paper Post Canyon flight game">
+    <canvas id="flight-canvas" aria-label="Canyon flight scene"></canvas>
+    <div id="toast" aria-live="polite"></div>
+    <button id="land-button" type="button">LAND RUN</button>
+    <div id="overlay" class="overlay">
+      <div class="title-card">
+        <p class="eyebrow">A HIGH-FLYING POSTAL RUN</p>
+        <h1 id="screen-title">PAPER POST<br><span>CANYON</span></h1>
+        <p class="tagline" id="screen-subtitle">A little paper. A long way home.</p>
+        <div class="instructions">
+          <span><b>↑ / SPACE</b> lift</span>
+          <span><b>← → / A D</b> steer</span>
+          <span><b>HOLD / POINTER</b> fly</span>
+          <span><b>P / ESC</b> pause</span>
+        </div>
+        <div id="result-stats"></div>
+        <button id="primary-button" type="button">START FLIGHT <span>↗</span></button>
+        <p class="microcopy">Collect letters · thread the rings · deliver the mail</p>
+      </div>
+    </div>
+    <div id="pause-card" class="pause-card" hidden>
+      <span class="pause-mark">Ⅱ</span>
+      <strong>FLIGHT PAUSED</strong>
+      <small>Press P or ESC to keep flying</small>
+    </div>
+    <div class="screen-corner">PAPER POST AIRWAYS <i>✦</i> EST. 1924</div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
